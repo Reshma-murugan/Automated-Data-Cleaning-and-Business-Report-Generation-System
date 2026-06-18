@@ -1,0 +1,20 @@
+# Database Configuration Secrets (CRITICAL: Do not push passwords to GitHub)
+.env
+
+# Virtual Environment (Very large, system-specific)
+venv/
+venv_env/
+
+# Python & Testing Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest/
+
+# Run Outputs & Processed Datasets (Usually excluded to keep Git history clean)
+data/processed/*.csv
+reports/*.xlsx
+reports/*.pdf
+
+# Keep the directory structure even if folders are empty
+!.gitkeep
